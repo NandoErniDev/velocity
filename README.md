@@ -45,7 +45,7 @@ Every craft has its own acceleration, top speed, handling, grip, boost capacity,
 | Action | Key |
 | --- | --- |
 | Throttle / brake | `W` / `S` (or `↑` / `↓`) |
-| Steer | `A` `D` (or `←` / `→`) |
+| Steer | `A` `D` (or `←` `→`) |
 | Boost | `Shift` |
 | Drift | `Space` |
 | Look back | `B` |
